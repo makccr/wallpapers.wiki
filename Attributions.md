@@ -1,6 +1,5 @@
 **Note:** I'm still working on building out all of these attributions. I didn't do this originally (I should have), but now it's taking me some time to track down a clean source for all of the images here. 
 
-# Attributions
 I know that people may get a bit weird about me sharing other people's work in a Git repository like this. But I really like the idea of having the wallpapers I use, easily accessible to anyone else. In an attempt to provide proper attribution for the original authors, and an attempt to make sure that said artists are cool with my sharing their work here, I've compiled a list of every image in this collection with a link to the original source where I found the image. If any of these author attributions or links are incorrect in some way, please feel free to contact me or submit a pull request. 
 
 ## Abstract
