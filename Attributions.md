@@ -38,5 +38,5 @@ I know that people may get a bit weird about me sharing other people's work in a
 
 ## Space
 
-### Win / Mac
+## Win / Mac
 * These are all default wallpapers from various versions of [Windows](https://www.microsoft.com/en-us/windows) or [MacOS](https://www.apple.com/macos/). I'm sure I could go into more details about the actual original authors, but I also feel that these images are so ubiquitous that this isn't really necessary.
