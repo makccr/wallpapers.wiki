@@ -2,7 +2,7 @@
 
 I know that people may get a bit weird about me sharing other people's work in a Git repository like this. But I really like the idea of having the wallpapers I use, easily accessible to anyone else. In an attempt to provide proper attribution for the original authors, and an attempt to make sure that said artists are cool with my sharing their work here, I've compiled a list of every image in this collection with a link to the original source where I found the image. If any of these author attributions or links are incorrect in some way, please feel free to contact me or submit a pull request. 
 
-## Abstract
+## [Abstract](https://github.com/makccr/wallpapers/tree/master/wallpapers/abstract)
 * [Sediment in the Gulf of Mexico](https://unsplash.com/photos/hoS3dzgpHzw) - US Geological Survey
 * [Neon Dream](https://unsplash.com/photos/9XngoIpxcEo) - Jr Korpa
 * [Walkhrome](https://unsplash.com/photos/r1tshZ754Yo) - Jr Korpa
@@ -17,26 +17,26 @@ I know that people may get a bit weird about me sharing other people's work in a
 * [3D Render](https://unsplash.com/photos/Y3DcgrqKb5k) - Pawel Czerwinski
 * [Hands](https://unsplash.com/photos/65L9MGXETQo) - Vinicius Amano
 
-## Animals
+## [Animals](https://github.com/makccr/wallpapers/tree/master/wallpapers/animals)
 
-## Art
+## [Art](https://github.com/makccr/wallpapers/tree/master/wallpapers/art)
 * [The Frontier](https://www.reddit.com/r/wallpaper/comments/qswblq/the_frontier_by_me_5120x2880/) - Moe Wanders
 
-## Films
+## [Films](https://github.com/makccr/wallpapers/tree/master/wallpapers/films)
 
-## Landscape
+## [Landscape](https://github.com/makccr/wallpapers/tree/master/wallpapers/landscape)
 * [Old Man of Storr](https://www.reddit.com/r/EarthPorn/comments/uaejqo/old_man_of_storr_isle_of_skye_scotland_oc/) - Drew
 
-## Light
+## [Light](https://github.com/makccr/wallpapers/tree/master/wallpapers/light)
 
-## Maller
+## [Maller](https://github.com/makccr/wallpapers/tree/master/wallpapers/maller)
 * All of these wallpapers were created by the same guy: [Justin Maller](http://www.justinmaller.com/).
 
-## People
+## [People](https://github.com/makccr/wallpapers/tree/master/wallpapers/people)
 
-## Psychedelic
+## [Psychedelic](https://github.com/makccr/wallpapers/tree/master/wallpapers/psychedelic)
 
-## Space
+## [Space](https://github.com/makccr/wallpapers/tree/master/wallpapers/space)
 
-## Win / Mac
+## [Win / Mac](https://github.com/makccr/wallpapers/tree/master/wallpapers/win-mac)
 * These are all default wallpapers from various versions of [Windows](https://www.microsoft.com/en-us/windows) or [MacOS](https://www.apple.com/macos/). I'm sure I could go into more details about the actual original authors, but I also feel that these images are so ubiquitous that this isn't really necessary.
