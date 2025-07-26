@@ -4,18 +4,4 @@ This page provides attribution for the images used in the [Wallpapers Repository
 
 It's also worth mentioning that the bulk of the images featured here were discovered and acquired from [Unsplash](https://unsplash.com/), a website that allows you to use any image copyright free. As such, you should be fine to use any image you've found here for personal or commercial use. 
 
-**TO VIEW ATTRIBUTION, SIMPLY CLICK ANY IMAGE INSIDE A COLLECTION**
-
-## 🎨 [Abstract](https://github.com/makccr/wallpapers/wiki/%F0%9F%8E%A8-Abstract)
-## 🐾 [Animals](https://github.com/makccr/wallpapers/tree/master/wallpapers/animals)
-## 🏛️ [Architecture](https://github.com/makccr/wallpapers/tree/master/wallpapers/architecture)
-## 🖼️ [Art](https://github.com/makccr/wallpapers/tree/master/wallpapers/art)
-## 🌄 [Landscapes](https://github.com/makccr/wallpapers/tree/master/wallpapers/landscape)
-## 💡 [Light](https://github.com/makccr/wallpapers/tree/master/wallpapers/light)
-## 🅼 [Makc](https://github.com/makccr/wallpapers/tree/master/wallpapers/makc)
-## 🎨 [Maller](https://github.com/makccr/wallpapers/tree/master/wallpapers/maller)
-## 👥 [People](https://github.com/makccr/wallpapers/tree/master/wallpapers/people)
-## 🌊 [Poseidon](https://github.com/makccr/wallpapers/tree/master/wallpapers/poseidon)
-## 🌈 [Psychedelic](https://github.com/makccr/wallpapers/tree/master/wallpapers/psychedelic)
-## 🚀 [Space](https://github.com/makccr/wallpapers/tree/master/wallpapers/space)
-## 💻 [Windows & MacOS](https://github.com/makccr/wallpapers/tree/master/wallpapers/win-mac)
+**To view attribution:** select an image collection form the side-bar, and simply click on any photo to be taken to the artist's homepage.
