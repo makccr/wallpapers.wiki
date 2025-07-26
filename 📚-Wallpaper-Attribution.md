@@ -1,8 +1,8 @@
 🛠️ This project is still. very much a work in progress—tracking down original sources for random images is more time-consuming than expected.
 
-This page provides attribution for the images used in the [Wallpapers Repository](https://github.com/makccr/wallpapers). Each image is displayed in a visual grid organized by category. Click any image to view its original source and creator.
+This page provides attribution for the images used in the [Wallpapers Repository](https://github.com/makccr/wallpapers). Each image is displayed in a visual grid organized by category. Click any image to view its original source and creator. The goal is to respect the work of the artists and photographers whose visuals I've curated—whether found online, part of public archives, or released under permissive licenses. Some of these are well-known works; others are more obscure finds worth highlighting.
 
-The goal is to respect the work of the artists and photographers whose visuals I've curated—whether found online, part of public archives, or released under permissive licenses. Some of these are well-known works; others are more obscure finds worth highlighting.
+It's also worth mentioning that the bulk of the images featured here were discovered and acquired from [Unsplash](https://unsplash.com/), a website that allows you to use any image copyright free. As such, you should be fine to use any image you've found here for personal or commercial use. 
 
 **TO VIEW ATTRIBUTION, SIMPLY CLICK ANY IMAGE BELOW**
 
@@ -33,12 +33,62 @@ A curated collection of tech-inspired and nature-driven abstract wallpapers—de
 ## 🐾 [Animals](https://github.com/makccr/wallpapers/tree/master/wallpapers/animals)
 A curated collection of high-quality animal wallpapers—featuring everything from deep-sea creatures to majestic African wildlife. These photos are vivid and natural, striking without being overwhelming. Perfect for keeping your desktop wild—but still calm, clean, and focused.
 
-<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/IMAGE.jpg" width="32%" height="220px"/></a>
+<a href="https://unsplash.com/id/foto/foto-skala-abu-abu-singa-tergeletak-di-lapangan-rumput-2nx1Z70CT8I"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/andrew-liu-2nx1Z70CT8I-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="https://unsplash.com/photos/silhouette-of-sea-turtle-underwater-_GqwoiT7QY8"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/anna-wangler-_GqwoiT7QY8-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="https://ventiviews.com/"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/cameron-venti-big-fish.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/courtnie-tosana-school-of-dolphins-in-australia.jpg" width="32%" height="220px"/></a>
+<a href="https://unsplash.com/@desrecits"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/des-recits-PWGv6s2n_Ok-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/flavio-gasperini-dolphin-coming-up-for-air.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/ingo-stiller-3tkxfe2GocY-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/joel-filipe-_AjqGGafofE-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/jordan-heinrichs-UpA6QvGpLHc-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/karl-ibri-CQqZ2BWeoAU-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/kris-mikael-krister-aGihPIbrtVE-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/lachlan-dempsey-black-whales.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/meditations-raven.png" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/noaa-AQx2VH2731k-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/NOUNS-dolphins.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/NOUNS-hairy-penguins-2.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/NOUNS-jellyfish.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/NOUNS-jellyfish-2.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/portrait-of-a-flying-falcon-on-a-black-background-illustration-vector.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/ricardo-braham-turtles-in-playa-del-carmen-mexico.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/richard-jacobs-8oenpCXktqQ-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/rishi-ragunathan-fs6NPHYMN7o-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/shaun-low-v8Un2Roo1Ak-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/Zebras.jpg" width="32%" height="220px"/></a>
 
 ## 🏛️ [Architecture](https://github.com/makccr/wallpapers/tree/master/wallpapers/architecture)
 This section features a mix of monumental structures from across history—primarily Greek, Roman, and ancient European architecture. You’ll also find standout examples of modern design and a touch of 18th- and 19th-century American architecture. From crumbling columns to sleek steel, these images capture form, symmetry, and human ambition in built form.
 
-<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/IMAGE.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/frank-samol-gslTbLa2FEA-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/hans-reniers-DELDTYAjPrg-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/hera.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jacek-dylag-DcQ8dSqEosA-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jamie-quirke-trdqBJbTv9U-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jaunt-and-joy-of-EmRp0jwg-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jeremy-bishop-HcgK4WoBwzg-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jovyn-chamb-iWMfiInivp4-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/k-mitch-hodge-oQ9pECond48-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/lewis-j-goetz-JbWg7W953LY-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/mathias-reding-AUDG_Ja0MOU-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/max-chen-ZQxxar2ovS0-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/mihaela-claudia-puscas-jTxzqYDR9oI-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/monitcehlllo.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/nader-saremi-VOuIAXFMmUU-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/ouael-ben-salah-0xe2FGo7Vc0-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/patricia-hellinger-HzYJ5e_0FEE-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/priscilla-fraire-_1LvAexVWa8-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/priyank-v-yP8HHiF2okM-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/rene-deanda-zfKlCKK-Ql0-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/sara-cottle-6iS1PGNwwAI-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/spencer-davis-ilQmlVIMN4c-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/stephanie-leblanc-53aGntxJ8iA-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/swapnil-deshpandey-ePyY_T5d6RI-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/venti-views-ytWSAmu2ITw-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/william-olivieri-vhKZvNFmpPU-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/wolfgang-weiser-TDcIDI9bY8A-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/yuki-hirosawa-RWCzERK2Peo-unsplash.jpg" width="32%" height="220px"/></a>
 
 ## 🖼️ [Art](https://github.com/makccr/wallpapers/tree/master/wallpapers/art)
 This section features a carefully selected collection of Romantic, Russian, and Religious artwork—rich in atmosphere, emotion, and symbolism. Expect dramatic lighting, sacred iconography, and sweeping historical scenes. These wallpapers carry weight and mood, often blurring the line between reverence and rebellion.
