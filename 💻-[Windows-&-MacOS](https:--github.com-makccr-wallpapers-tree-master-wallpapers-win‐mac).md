@@ -1,0 +1,3 @@
+The classic default wallpapers from Windows and MacOS—those iconic images we all grew up with. We all know these images so well that they really don't require attribution, I’ve done my best to credit sources wherever possible. Don't be a linux snob. Windows and MacOS suck, but they have managed to source some talented artists over the years of development. 
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/win-mac/IMAGE.jpg" width="32%" height="220px"/></a>
