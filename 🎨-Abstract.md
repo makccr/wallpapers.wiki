@@ -1,4 +1,3 @@
-## 🎨 [Abstract](https://github.com/makccr/wallpapers/tree/master/wallpapers/abstract)
 A curated collection of tech-inspired and nature-driven abstract wallpapers—designed to look dope without demanding attention. These backgrounds blend form and function, keeping your desktop clean, focused, and ready for work. No distractions. Just vibes.
 
 <a href="https://unsplash.com/@pawel_czerwinski"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/acrylic-paint-1.jpg" width="32%" height="220px"/></a>
