@@ -1,0 +1,30 @@
+This section features a mix of monumental structures from across history—primarily Greek, Roman, and ancient European architecture. You’ll also find standout examples of modern design and a touch of 18th- and 19th-century American architecture. From crumbling columns to sleek steel, these images capture form, symmetry, and human ambition in built form.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/frank-samol-gslTbLa2FEA-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/hans-reniers-DELDTYAjPrg-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/hera.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jacek-dylag-DcQ8dSqEosA-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jamie-quirke-trdqBJbTv9U-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jaunt-and-joy-of-EmRp0jwg-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jeremy-bishop-HcgK4WoBwzg-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/jovyn-chamb-iWMfiInivp4-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/k-mitch-hodge-oQ9pECond48-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/lewis-j-goetz-JbWg7W953LY-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/mathias-reding-AUDG_Ja0MOU-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/max-chen-ZQxxar2ovS0-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/mihaela-claudia-puscas-jTxzqYDR9oI-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/monitcehlllo.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/nader-saremi-VOuIAXFMmUU-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/ouael-ben-salah-0xe2FGo7Vc0-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/patricia-hellinger-HzYJ5e_0FEE-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/priscilla-fraire-_1LvAexVWa8-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/priyank-v-yP8HHiF2okM-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/rene-deanda-zfKlCKK-Ql0-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/sara-cottle-6iS1PGNwwAI-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/spencer-davis-ilQmlVIMN4c-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/stephanie-leblanc-53aGntxJ8iA-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/swapnil-deshpandey-ePyY_T5d6RI-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/venti-views-ytWSAmu2ITw-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/william-olivieri-vhKZvNFmpPU-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/wolfgang-weiser-TDcIDI9bY8A-unsplash.jpg" width="32%" height="220px"/></a>
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/yuki-hirosawa-RWCzERK2Peo-unsplash.jpg" width="32%" height="220px"/></a>
