@@ -1,55 +1,37 @@
-**Note:** I'm still working on building out all of these attributions. I didn't do this originally (I should have), but now it's taking me some time to track down a clean source for all of the images here. 
+#### THIS PAGE IS STILL UNDER CONSTRUCTION & NOT ALL ATTRIBUTIONS ARE INCLUDED 
+
+Below I've collected all the images in this repository and provided proper links to the original artist. The images are broken down by category and have an <a> tag around the image that links to the original artist's website andior social media page. To view the original source or artist simply click on the image below.  
 
 I know that people may get a bit weird about me sharing other people's work in a Git repository like this. But I really like the idea of having the wallpapers I use, easily accessible to anyone else. In an attempt to provide proper attribution for the original authors, and an attempt to make sure that said artists are cool with my sharing their work here, I've compiled a list of every image in this collection with a link to the original source where I found the image. If any of these author attributions or links are incorrect in some way, please feel free to contact me or submit a pull request. 
 
 ## [Abstract](https://github.com/makccr/wallpapers/tree/master/wallpapers/abstract)
-### Click on an image to go to artist's profile
 
-<a href="https://unsplash.com/@pawel_czerwinski" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/acrylic-paint-1.jpg" width="30%" align="left"/>
-<a href="https://unsplash.com/@pawel_czerwinski" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/acrylic-paint-2.jpg" width="30%" align="center"/>
-<a href="https://unsplash.com/@pawel_czerwinski" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/acrylic-paint-3.jpg" width="30%" align="right"/>
+<a href="https://unsplash.com/@pawel_czerwinski" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/acrylic-paint-1.jpg" width="30%" align="left"/></a>
+<a href="https://unsplash.com/@pawel_czerwinski" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/acrylic-paint-2.jpg" width="30%" align="center"/></a>
+<a href="https://unsplash.com/@pawel_czerwinski" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/acrylic-paint-3.jpg" width="30%" align="right"/></a><br>
 
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="left"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="center"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="right"/>
+<a href="https://unsplash.com/photos/a-close-up-of-a-red-and-blue-fluid-substance-xzH7K6nVVgI" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/fluid-art.jpg" width="30%" align="left"/></a>
+<a href="https://unsplash.com/@flyd2069" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/fly-d-art-photographer-0zMHO8FTOUw-unsplash.jpg" width="30%" align="center"/></a>
+<a href="https://unsplash.com/@flyd2069" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/fly-d-art-photographer-7PF3tync7xE-unsplash.jpg" width="30%" align="right"/></a><br>
 
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="left"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="center"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="right"/>
+<a href="https://unsplash.com/@flyd2069" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/fly-d-art-photographer-WvCyR1gTDoA-unsplash.jpg" width="30%" align="left"/></a>
+<a href="https://unsplash.com/@flyd2069" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/fly-d-art-photographer-XfG3mtbC3ns-unsplash.jpg" width="30%" align="center"/></a>
+<a href="https://unsplash.com/@flyd2069" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/fly-d-art-photographer-X-JMt2vfUdo-unsplash.jpg" width="30%" align="right"/></a><br>
 
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="left"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="center"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="right"/>
+<a href="https://unsplash.com/@jrkorpa" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/golden-lights.jpg" width="30%" align="left"/></a>
+<a href="https://unsplash.com/photos/65L9MGXETQo"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/Hands.jpg" width="30%" align="center"/></a>
+<a href="https://unsplash.com/pt-br/@joelfilip" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/joel-filipe-QwoNAhbmLLo-unsplash.jpg" width="30%" align="right"/></a><br>
 
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="left"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="center"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="right"/>
+<a href="https://artistryaudio.com/unsplash_lucas_benjamin/" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/lucas-benjamin-R79qkPYvrcM-unsplash.jpg" width="30%" align="left"/></a>
+<a href="https://unsplash.com/photos/9XngoIpxcEo" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/neon-dream.jpg" width="30%" align="center"/></a>
+<a href="https://www.wallpaperup.com/1330816/Neon_Paint.html" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/neon-paint.jpg" width="30%" align="right"/></a><br>
 
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="left"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="center"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="right"/>
+<a href="https://unsplash.com/@octopus_photo" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/pete-godfrey-F_B6TM8uT2s-unsplash.jpg" width="30%" align="left"/></a>
+<a href="https://unsplash.com/@pawel_czerwinski" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/sand-1.jpg" width="30%" align="center"/></a>
+<a href="https://unsplash.com/@pawel_czerwinski" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/sand-2.jpg" width="30%" align="right"/></a><br>
 
-
-
-
-* [Sediment in the Gulf of Mexico](https://unsplash.com/photos/hoS3dzgpHzw) - US Geological Survey
-* [Neon Dream](https://unsplash.com/photos/9XngoIpxcEo) - Jr Korpa
-* [Walkhrome](https://unsplash.com/photos/r1tshZ754Yo) - Jr Korpa
-* [Golden Lights](https://unsplash.com/@jrkorpa) - Jr Korpa
-* [Neon Paint](https://www.wallpaperup.com/1330816/Neon_Paint.html) - Kahox
-* [Museum of Pop Culture](https://unsplash.com/photos/U3cctUBucn0) - Ryan Stone
-* [Fluid Art](https://unsplash.com/photos/xzH7K6nVVgI) - Adrien Converse
-* [Metric Alphabet](https://unsplash.com/photos/z0MDyylvY1k) - Scott Rodgerson
-* [Reflector Sheets](https://unsplash.com/photos/Z6HQ0EhoD6g) - Joshua Oluwagbemiga
-* [Acrylic Paint 1-3](https://unsplash.com/@pawel_czerwinski) - Pawel Czerwinski
-* [Sand 1-2](https://unsplash.com/@pawel_czerwinski) - Pawel Czerwinski
-* [3D Render](https://unsplash.com/photos/Y3DcgrqKb5k) - Pawel Czerwinski
-* [Hands](https://unsplash.com/photos/65L9MGXETQo) - Vinicius Amano
-
-
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="left"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="center"/>
-<a href="ATTRIBUTION" target="_blank"><img src="IMAGE" width="30%" align="right"/>
+<a href="https://unsplash.com/photos/hoS3dzgpHzw" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/sediment-in-the-gulf-of-mexico.jpg" width="30%" align="left"/></a>
+<a href="https://unsplash.com/photos/r1tshZ754Yo" target="_blank"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/Walkhrome.jpg" width="30%" align="center"/></a><br>
 
 ## [Animals](https://github.com/makccr/wallpapers/tree/master/wallpapers/animals)
 
