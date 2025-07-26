@@ -1,0 +1,3 @@
+A diverse collection of landscapes spanning American, European, and Mediterranean scenes. From rolling hills and dense forests to sun-drenched coasts and rugged mountains, these wallpapers capture the natural beauty and varied moods of these regions.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/landscapes/IMAGE.jpg" width="32%" height="220px"/></a>
