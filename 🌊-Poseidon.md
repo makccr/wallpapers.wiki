@@ -1,0 +1,3 @@
+A collection dedicated to the sea—featuring breathtaking coastlines, serene oceans, and boats that evoke a sense of adventure and calm. Perfect for those who find inspiration in salt air and endless horizons-or those of us who just really like Rum.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/poseidon/IMAGE.jpg" width="32%" height="220px"/></a>
