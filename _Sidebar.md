@@ -1,0 +1,15 @@
+# 📁 Wallpaper Collections
+
+- 🎨 [Abstract](https://github.com/makccr/wallpapers/wiki/%F0%9F%8E%A8-Abstract)
+- 🐾 [Animals](https://github.com/makccr/wallpapers/tree/master/wallpapers/animals)
+- 🏛️ [Architecture](https://github.com/makccr/wallpapers/tree/master/wallpapers/architecture)
+- 🖼️ [Art](https://github.com/makccr/wallpapers/tree/master/wallpapers/art)
+- 🌄 [Landscapes](https://github.com/makccr/wallpapers/tree/master/wallpapers/landscape)
+- 💡 [Light](https://github.com/makccr/wallpapers/tree/master/wallpapers/light)
+- 🅼 [Makc](https://github.com/makccr/wallpapers/tree/master/wallpapers/makc)
+- 🎨 [Maller](https://github.com/makccr/wallpapers/tree/master/wallpapers/maller)
+- 👥 [People](https://github.com/makccr/wallpapers/tree/master/wallpapers/people)
+- 🌊 [Poseidon](https://github.com/makccr/wallpapers/tree/master/wallpapers/poseidon)
+- 🌈 [Psychedelic](https://github.com/makccr/wallpapers/tree/master/wallpapers/psychedelic)
+- 🚀 [Space](https://github.com/makccr/wallpapers/tree/master/wallpapers/space)
+- 💻 [Windows & MacOS](https://github.com/makccr/wallpapers/tree/master/wallpapers/win-mac)
