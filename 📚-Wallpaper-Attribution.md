@@ -5,7 +5,7 @@ The goal is to respect the work of the artists and photographers whose visuals I
 
 **TO VIEW ATTRIBUTION, SIMPLY CLICK ANY IMAGE BELOW**
 
-### 📁 Abstract
+## 🎨 Abstract
 A curated collection of tech-inspired and nature-driven abstract wallpapers—designed to look dope without demanding attention. These backgrounds blend form and function, keeping your desktop clean, focused, and ready for work. No distractions. Just vibes.
 
 <a href="https://unsplash.com/@pawel_czerwinski"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/acrylic-paint-1.jpg" width="32%" height="220px"/></a>
@@ -29,19 +29,62 @@ A curated collection of tech-inspired and nature-driven abstract wallpapers—de
 <a href="https://unsplash.com/photos/hoS3dzgpHzw"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/sediment-in-the-gulf-of-mexico.jpg" width="32%" height="220px"/></a>
 <a href="https://unsplash.com/photos/r1tshZ754Yo"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/Walkhrome.jpg" width="32%" height="220px"/></a>
 
-### 📁 Animals
+## 🐾 Animals
 A curated collection of high-quality animal wallpapers—featuring everything from deep-sea creatures to majestic African wildlife. These photos are vivid and natural, striking without being overwhelming. Perfect for keeping your desktop wild—but still calm, clean, and focused.
 
 <a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/animals/IMAGE.jpg" width="32%" height="220px"/></a>
 
-### 📁 Architecture
-### 📁 Art
-### 📁 Landscape
-### 📁 Light
-### 📁 Makc
-### 📁 Maller
-### 📁 People
-### 📁 Posideon
-### 📁 Psychedelic
-### 📁 Space
-### 📁 Windows / Mac
+## 🏛️ Architecture
+This section features a mix of monumental structures from across history—primarily Greek, Roman, and ancient European architecture. You’ll also find standout examples of modern design and a touch of 18th- and 19th-century American architecture. From crumbling columns to sleek steel, these images capture form, symmetry, and human ambition in built form.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/architecture/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 🖼️ Art
+This section features a carefully selected collection of Romantic, Russian, and Religious artwork—rich in atmosphere, emotion, and symbolism. Expect dramatic lighting, sacred iconography, and sweeping historical scenes. These wallpapers carry weight and mood, often blurring the line between reverence and rebellion.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/art/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 🌄 Landscapes
+A diverse collection of landscapes spanning American, European, and Mediterranean scenes. From rolling hills and dense forests to sun-drenched coasts and rugged mountains, these wallpapers capture the natural beauty and varied moods of these regions.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/landscapes/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 💡 Light
+A collection of bright, vibrant wallpapers that might break dark mode—but in the best way. These backgrounds bring energy and contrast, perfect if you want your desktop to pop with bold, eye-catching visuals.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/light/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 🅼 Makc
+A collection of wallpapers inspired by nerdy tech culture—featuring Linux distro wallpapers, yin-yang motifs, retro tech brands, and even logos for classic command-line tools like Vim. If you're as big of a tech nerd as me you might be into this collection, but most can probably just float right over this category. 
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/makc/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 🎨 Maller
+The entire collection is just art from [Justin Maller](https://justinmaller.com/), featuring mainly his abstract, unbranded wallpapers—all in sharp 1080p resolution (sorry about that, you can run it through one of those AI upscale tools if you want). Expect bold shapes, vivid colors, and dynamic compositions perfect for making your desktop pop.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/maller/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 👥 People
+A curated gallery of portraits featuring influential authors, iconic figures like Audrey Hepburn, historic presidents, and select modern personalities. These wallpapers celebrate individuals who have left a mark on culture, history, and inspiration.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/people/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 🌊 Poseidon
+A collection dedicated to the sea—featuring breathtaking coastlines, serene oceans, and boats that evoke a sense of adventure and calm. Perfect for those who find inspiration in salt air and endless horizons-or those of us who just really like Rum.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/poseidon/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 🌈 Psychedelic
+A wild ride of visuals inspired by psychedelic art—think vivid colors, swirling patterns, and mind-bending designs. Perfect for fans of DMT-inspired creativity and surreal, trippy vibes.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/psychedelic/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 🚀 Space
+In case the seas wasn't for you: explore the cosmos with wallpapers featuring stars, planets, galaxies, and the vast mysteries of the universe. Perfect for those inspired by the infinite and the unknown.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/space/IMAGE.jpg" width="32%" height="220px"/></a>
+
+## 💻 Win/Mac
+The classic default wallpapers from Windows and MacOS—those iconic images we all grew up with. We all know these images so well that they really don't require attribution, I’ve done my best to credit sources wherever possible. Don't be a linux snob. Windows and MacOS suck, but they have managed to source some talented artists over the years of development. 
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/win-mac/IMAGE.jpg" width="32%" height="220px"/></a>
