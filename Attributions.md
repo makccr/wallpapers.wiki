@@ -1,5 +1,3 @@
-#### THIS PAGE IS STILL UNDER CONSTRUCTION & NOT ALL ATTRIBUTIONS ARE INCLUDED 
-
 Below I've collected all the images in this repository and provided proper links to the original artist. The images are broken down by category and have an <a> tag around the image that links to the original artist's website andior social media page. To view the original source or artist simply click on the image below.  
 
 I know that people may get a bit weird about me sharing other people's work in a Git repository like this. But I really like the idea of having the wallpapers I use, easily accessible to anyone else. In an attempt to provide proper attribution for the original authors, and an attempt to make sure that said artists are cool with my sharing their work here, I've compiled a list of every image in this collection with a link to the original source where I found the image. If any of these author attributions or links are incorrect in some way, please feel free to contact me or submit a pull request. 
@@ -27,6 +25,7 @@ I know that people may get a bit weird about me sharing other people's work in a
 <a href="https://unsplash.com/photos/r1tshZ754Yo"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/abstract/Walkhrome.jpg" width="32%" height="220px"/></a>
 
 ## [Animals](https://github.com/makccr/wallpapers/tree/master/wallpapers/animals)
+<a href="ATTRIBITION"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/FOLDER/IMAGE.JPG" width="32%" height="220px"/></a>
 
 ## [Art](https://github.com/makccr/wallpapers/tree/master/wallpapers/art)
 * [The Frontier](https://www.reddit.com/r/wallpaper/comments/qswblq/the_frontier_by_me_5120x2880/) - Moe Wanders
