@@ -1,0 +1,3 @@
+The entire collection is just art from [Justin Maller](https://justinmaller.com/), featuring mainly his abstract, unbranded wallpapers—all in sharp 1080p resolution (sorry about that, you can run it through one of those AI upscale tools if you want). Expect bold shapes, vivid colors, and dynamic compositions perfect for making your desktop pop.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/maller/IMAGE.jpg" width="32%" height="220px"/></a>
