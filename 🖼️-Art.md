@@ -1,0 +1,3 @@
+This section features a carefully selected collection of Romantic, Russian, and Religious artwork—rich in atmosphere, emotion, and symbolism. Expect dramatic lighting, sacred iconography, and sweeping historical scenes. These wallpapers carry weight and mood, often blurring the line between reverence and rebellion.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/art/IMAGE.jpg" width="32%" height="220px"/></a>
