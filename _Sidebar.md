@@ -12,4 +12,4 @@
 #### 📁 [Poseidon](https://github.com/makccr/wallpapers/wiki/Poseidon)
 #### 📁 [Psychedelic](https://github.com/makccr/wallpapers/wiki/Psychedelic)
 #### 📁 [Space](LINK)
-#### 📁 [Windows & MacOS](https://github.com/makccr/wallpapers/wiki/%F0%9F%92%BBWindows-&-MacOS)
+#### 📁 [Windows & MacOS](https://github.com/makccr/wallpapers/wiki/Windows-&-MacOS)
