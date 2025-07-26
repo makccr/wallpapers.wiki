@@ -1,0 +1,3 @@
+A curated gallery of portraits featuring influential authors, iconic figures like Audrey Hepburn, historic presidents, and select modern personalities. These wallpapers celebrate individuals who have left a mark on culture, history, and inspiration.
+
+<a href="LINK"><img src="https://raw.githubusercontent.com/makccr/wallpapers/refs/heads/master/wallpapers/people/IMAGE.jpg" width="32%" height="220px"/></a>
