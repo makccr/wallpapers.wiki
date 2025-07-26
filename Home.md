@@ -6,7 +6,7 @@ It's also worth mentioning that the bulk of the images featured here were discov
 
 **TO VIEW ATTRIBUTION, SIMPLY CLICK ANY IMAGE INSIDE A COLLECTION**
 
-## 🎨 [Abstract](https://github.com/makccr/wallpapers/tree/master/wallpapers/abstract)
+## 🎨 [Abstract](https://github.com/makccr/wallpapers/wiki/%F0%9F%8E%A8-Abstract)
 ## 🐾 [Animals](https://github.com/makccr/wallpapers/tree/master/wallpapers/animals)
 ## 🏛️ [Architecture](https://github.com/makccr/wallpapers/tree/master/wallpapers/architecture)
 ## 🖼️ [Art](https://github.com/makccr/wallpapers/tree/master/wallpapers/art)
